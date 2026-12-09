@@ -1,4 +1,5 @@
-# Census Team Collaboration Notes
+﻿# Census Team Collaboration Notes
 
 ## Sorting & Complexity Log
-Status: Waiting for Census sorting implementation.
+Status: Implemented age, height, and gender comparators.
+Sorting complexity: O(n log n) Timsort via Collections.sort.
