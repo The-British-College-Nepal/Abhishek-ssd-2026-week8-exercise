@@ -1,4 +1,5 @@
-# Census Team Collaboration Notes
+﻿# Census Team Collaboration Notes
 
 ## Sorting & Complexity Log
-Status: Teammate added complexity notes (O(n log n) Timsort via Collections.sort).
+Status: Implemented age, height, and gender comparators.
+Teammate complexity note: O(n log n) Timsort via Collections.sort.
