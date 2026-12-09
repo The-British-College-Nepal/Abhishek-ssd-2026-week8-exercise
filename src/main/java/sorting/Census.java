@@ -9,10 +9,10 @@ import java.util.List;
 /**
  * Census class managing a list of Person instances.
  *
- * Task 1 (Issue #1): Complete addPerson, removePerson, countPeople, countMales, countFemales.
- * Task 2 (Issue #2): Complete sortOnAge, sortOnHeight, sortOnGender using Comparators.
+ * Task 1 (Issue #1): Counting and managing people.
+ * Task 2 (Issue #2): Sorting using Comparators.
  *
- * @author mdixon (adapted for SSD 2026 by Sudan Pudasaini)
+ * @author mdixon
  */
 public class Census {
 
